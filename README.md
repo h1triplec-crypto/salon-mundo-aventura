@@ -30,4 +30,4 @@ npm run video    # genera avance + video 720p/1080p desde assets-raw/video/ (usa
 | `public/videos/` | Video de una fiesta real: avance mudo (~2 MB), 720p (~21 MB) y 1080p (~48 MB) |
 | `design-system/` | Decisiones de diseño (paleta, tipografía, patrones) |
 
-Los datos que hay que confirmar con el negocio están en **[PENDIENTES.md](PENDIENTES.md)**.
+Los datos del negocio (contacto, turnos, políticas, redes) se editan en **`lib/site.ts`**; paquetes y adicionales en **`lib/packages.ts`**; preguntas frecuentes en **`lib/content.ts`**.

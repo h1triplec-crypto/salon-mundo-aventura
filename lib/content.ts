@@ -64,7 +64,6 @@ export const timeline = [
 
 export type Faq = { q: string; a: string };
 
-// PENDIENTE: validar cada respuesta con el negocio.
 export const faqs: Faq[] = [
   {
     q: "¿Cuántos niños y adultos entran?",
@@ -100,7 +99,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "¿Qué pasa si necesito cambiar la fecha?",
-    a: `Puedes reprogramar avisándonos con al menos ${policies.rescheduleNoticeDays} días de anticipación, sujeto a disponibilidad.`,
+    a: `Puedes cambiar la fecha avisándonos con al menos ${policies.rescheduleNotice} de anticipación, sujeto a disponibilidad. Si el aviso llega con menos tiempo, el anticipo del ${policies.depositPercent}% se retiene como compensación por daños y perjuicios.`,
   },
   ...(promo.active
     ? [

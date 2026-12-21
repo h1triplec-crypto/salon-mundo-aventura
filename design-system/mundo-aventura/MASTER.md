@@ -35,7 +35,8 @@ Siguiendo la skill **frontend-design** ("concentra la audacia en un solo lugar")
   greca. Siluetas planas con cortes (máscaras SVG), sin degradados ni contornos.
 - **Piezas** (`components/jungle/`):
   - `TikiFace`: el logo redibujado por partes, como sticker troquelado.
-  - `TikiGuide`: mascota que parpadea, habla con globos y salta al tocarla.
+  - `TikiGuide`: la mascota **Zaruk** (nombre oficial), que parpadea, habla con globos
+    y salta al tocarla. El nombre sale de `site.mascot`.
   - `Vine`: lianas que se mecen.
   - `Monstera`: hojas con cortes, como en el catálogo PDF.
   - `Fireflies`: luciérnagas ámbar, que hacen eco de los LED del templo.

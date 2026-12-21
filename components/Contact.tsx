@@ -6,14 +6,21 @@ import { Reveal } from "./ui/Reveal";
 import { Icon } from "./ui/Icon";
 import { FacebookIcon, InstagramIcon, TikTokIcon, WhatsAppIcon } from "./ui/BrandIcons";
 
-export function SocialLinks({ tone = "dark" }: { tone?: "dark" | "light" }) {
+export function SocialLinks({
+  tone = "dark",
+  className = "",
+}: {
+  tone?: "dark" | "light";
+  className?: string;
+}) {
   const links = [
     { href: site.social.instagram, label: "Instagram", Icon: InstagramIcon },
     { href: site.social.facebook, label: "Facebook", Icon: FacebookIcon },
     { href: site.social.tiktok, label: "TikTok", Icon: TikTokIcon },
   ].filter((l) => l.href);
+  if (links.length === 0) return null;
   return (
-    <ul className="flex gap-2">
+    <ul className={`flex gap-2 ${className}`}>
       {links.map(({ href, label, Icon: I }) => (
         <li key={label}>
           <a
@@ -38,7 +45,7 @@ export function SocialLinks({ tone = "dark" }: { tone?: "dark" | "light" }) {
 export function Contact() {
   const hasCoords = site.lat != null && site.lng != null;
   const query = hasCoords ? `${site.lat},${site.lng}` : site.mapQuery;
-  const embedSrc = `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=${hasCoords ? 17 : 13}&hl=es&output=embed`;
+  const embedSrc = `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=${hasCoords ? 17 : 16}&hl=es&output=embed`;
   const mapsUrl =
     site.mapsUrl ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`;
 
@@ -93,9 +100,12 @@ export function Contact() {
                   <h3 className="mt-4 font-sans text-base font-bold text-ink">Atención y visitas</h3>
                   <ul className="mt-1 space-y-1">
                     {attentionHours.map((h) => (
-                      <li key={h.days} className="flex items-center justify-between gap-3 text-[0.95rem]">
-                        <span className="text-ink-soft">{h.days}</span>
-                        <span className="font-semibold tabular-nums text-ink">{h.hours}</span>
+                      <li key={h.days} className="text-[0.95rem]">
+                        <span className="flex items-center justify-between gap-3">
+                          <span className="text-ink-soft">{h.days}</span>
+                          <span className="text-right font-semibold tabular-nums text-ink">{h.hours}</span>
+                        </span>
+                        {h.note && <span className="block text-[0.82rem] text-ink-soft">{h.note}</span>}
                       </li>
                     ))}
                   </ul>
@@ -107,8 +117,13 @@ export function Contact() {
                   <Phone className="h-5 w-5" aria-hidden />
                 </span>
                 <div>
-                  <h3 className="font-sans text-base font-bold text-ink">WhatsApp</h3>
-                  <p className="mt-0.5 text-[0.95rem] tabular-nums text-ink-soft">{site.whatsappDisplay}</p>
+                  <h3 className="font-sans text-base font-bold text-ink">WhatsApp y llamadas</h3>
+                  <a
+                    href={`tel:${site.phone}`}
+                    className="mt-0.5 inline-flex min-h-11 items-center text-[1.05rem] font-bold tabular-nums text-jungle-700 underline-offset-4 hover:underline"
+                  >
+                    {site.whatsappDisplay}
+                  </a>
                 </div>
               </div>
 

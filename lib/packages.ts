@@ -1,7 +1,7 @@
 // Paquetes y adicionales.
 //
 // Precios de paquetes: catálogo PDF (precio regular y promo inauguración).
-// Precios de adicionales: PENDIENTE. Se estimaron a partir de la diferencia
+// Precios de adicionales (referenciales): se estimaron a partir de la diferencia
 // entre paquetes, con un pequeño recargo al contratarlos por separado
 // para que el paquete siempre convenga:
 //   Aventura − Explorador  = Bs 800  → payaso + invitación   (suelto: 750 + 150 = 900)

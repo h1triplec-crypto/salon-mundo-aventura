@@ -20,7 +20,16 @@ const jsonLd = {
   "@type": "EventVenue",
   name: site.name,
   description: site.description,
-  address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "BO" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.address,
+    addressLocality: site.locality,
+    addressRegion: site.city,
+    addressCountry: "BO",
+  },
+  geo: { "@type": "GeoCoordinates", latitude: site.lat, longitude: site.lng },
+  hasMap: site.mapsUrl,
+  telephone: site.phone,
   maximumAttendeeCapacity: capacity.totalGuests,
   makesOffer: packages.map((p) => ({
     "@type": "Offer",

@@ -15,9 +15,7 @@ export function Footer() {
             {site.category} en {site.city}. Un espacio seguro, divertido y acogedor para celebrar
             cumpleaños inolvidables.
           </p>
-          <div className="mt-5">
-            <SocialLinks tone="light" />
-          </div>
+          <SocialLinks tone="light" className="mt-5" />
         </div>
 
         <nav aria-label="Secciones" className="md:col-span-3">

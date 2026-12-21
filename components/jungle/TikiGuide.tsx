@@ -3,10 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { TikiFace } from "./TikiFace";
+import { site } from "@/lib/site";
 
-// Lo que dice el Tiki. El primero aparece solo; el resto, al tocarlo.
+// Lo que dice la mascota (Zaruk). El primero aparece solo; el resto, al tocarlo.
 const lines = [
-  "¡Hola, explorador! Soy Tiki, guardián del templo.",
+  `¡Hola, explorador! Soy ${site.mascot}, guardián del templo.`,
   "El cumpleañero se sienta en mi trono.",
   "Psst… hay un mono columpiándose más abajo.",
   "Tres zonas de juego: ¡nadie se aburre!",
@@ -14,7 +15,7 @@ const lines = [
 ];
 
 /**
- * Mascota guía: el Tiki flota, parpadea y "habla" con globos de diálogo.
+ * Mascota guía (Zaruk, el tiki del logo): flota, parpadea y "habla" con globos.
  * Al tocarlo salta y dice la siguiente frase.
  * El contenedor no fija `position`: quien lo usa lo ubica (absolute, etc.).
  */
@@ -84,7 +85,7 @@ export function TikiGuide({
 
       <motion.button
         type="button"
-        aria-label="Tiki, el guía de Mundo Aventura. Toca para escuchar otro dato."
+        aria-label={`${site.mascot}, el guía de Mundo Aventura. Toca para escuchar otro dato.`}
         onClick={() => {
           setHop((h) => h + 1);
           say((index + 1) % lines.length);
