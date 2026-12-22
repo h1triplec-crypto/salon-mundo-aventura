@@ -1,4 +1,4 @@
-// Los 15 servicios del salón (catálogo PDF), agrupados en 5 categorías.
+// Los servicios del salón, agrupados en 5 categorías.
 // Todos están incluidos en cualquier paquete.
 import type { StaticImageData } from "next/image";
 import { services as img } from "./images";
@@ -85,7 +85,7 @@ export const serviceGroups: ServiceGroup[] = [
     id: "juegos",
     label: "Juegos",
     icon: "Footprints",
-    summary: "Tres zonas de juego protegidas con malla para gastar energía.",
+    summary: "Zonas de juego protegidas con malla para gastar energía.",
     items: [
       {
         name: "Parque con obstáculos",
@@ -104,6 +104,12 @@ export const serviceGroups: ServiceGroup[] = [
         description:
           "Zona de saltos para moverse, reír y llenarse de adrenalina, con bordes acolchados y malla de protección.",
         image: img.trampolines,
+      },
+      {
+        name: "Futbolín",
+        description:
+          "Futbolín de madera para armar partidos, competir en equipo y sumar aún más diversión a la fiesta.",
+        image: img.futbolin,
       },
     ],
   },

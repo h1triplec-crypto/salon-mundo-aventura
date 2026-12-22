@@ -31,6 +31,7 @@ import baul from "@/assets/images/services/baul.jpg";
 import parqueObstaculos from "@/assets/images/services/parque-obstaculos.jpg";
 import resbalines from "@/assets/images/services/resbalines.jpg";
 import trampolines from "@/assets/images/services/trampolines.jpg";
+import futbolin from "@/assets/images/services/futbolin.jpg";
 import meson from "@/assets/images/services/meson.jpg";
 import parrillero from "@/assets/images/services/parrillero.jpg";
 import cocina from "@/assets/images/services/cocina.jpg";
@@ -86,6 +87,7 @@ export const services = {
   parqueObstaculos,
   resbalines,
   trampolines,
+  futbolin,
   meson,
   parrillero,
   cocina,

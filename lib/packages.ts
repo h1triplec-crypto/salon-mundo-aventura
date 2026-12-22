@@ -111,7 +111,7 @@ export const packageById = Object.fromEntries(packages.map((p) => [p.id, p])) as
 export const baseInclusions = [
   "Salón exclusivo para tu evento",
   "5 horas de fiesta",
-  "Los 15 servicios y ambientes",
+  "Los 16 servicios y ambientes",
   "Zona de juegos completa",
   "Cocina, freezer, mesón y parrilla",
 ];

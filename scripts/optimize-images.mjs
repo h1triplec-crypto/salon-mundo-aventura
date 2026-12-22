@@ -49,6 +49,7 @@ const photos = [
   ["pdf/p5_3_414.jpeg", "images/services/parque-obstaculos.jpg", 1400],
   ["pdf/p5_4_417.jpeg", "images/services/resbalines.jpg", 1400],
   ["pdf/p5_2_411.jpeg", "images/services/trampolines.jpg", 1400],
+  ["futbolin.jpg", "images/services/futbolin.jpg", 1400],
   ["pdf/p6_1_426.jpeg", "images/services/meson.jpg", 1400],
   ["pdf/p6_3_432.jpeg", "images/services/parrillero.jpg", 1400],
   ["pdf/p6_4_435.jpeg", "images/services/cocina.jpg", 1400],

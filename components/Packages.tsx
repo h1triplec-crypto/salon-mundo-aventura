@@ -199,7 +199,7 @@ export function Packages() {
           title="Elige el paquete para tu fiesta"
           subtitle={
             <>
-              Todos incluyen el salón completo con sus 15 servicios y 5 horas de fiesta.
+              Todos incluyen el salón completo con sus 16 servicios y 5 horas de fiesta.
               {promo.active && (
                 <>
                   {" "}

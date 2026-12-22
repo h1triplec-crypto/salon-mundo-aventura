@@ -21,7 +21,7 @@ npm run video    # genera avance + video 720p/1080p desde assets-raw/video/ (usa
 |---|---|
 | `lib/site.ts` | Datos del negocio: contacto, turnos, aforo, promo, políticas de reserva |
 | `lib/packages.ts` | Paquetes, adicionales y la lógica de precios (promo, ahorro, precio por niño) |
-| `lib/services.ts` | Los 15 servicios del catálogo, en 5 categorías |
+| `lib/services.ts` | Los servicios del salón, en 5 categorías |
 | `lib/content.ts` | Textos: beneficios, cronograma, pasos de reserva, FAQ, galería |
 | `lib/whatsapp.ts` | Links y mensajes prellenados de WhatsApp (general y por paquete) |
 | `components/` | Una sección por archivo; `components/ui/` tiene las piezas base |
